@@ -1,1 +1,1 @@
-![Test wiki](images/ClassDiagramShopbee) Commit ảnh test chương trình ở đây!
+![Test wiki](images/ClassDiagramShopbee.png) Commit ảnh test chương trình ở đây!
